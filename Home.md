@@ -23,7 +23,7 @@ paste this into build.gradle:
 dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 
-    implementation fg.deobf("curse.maven:storyverse-1061764:5522925")
+    implementation fg.deobf("curse.maven:storyverse-1061764:5527322")
     implementation fg.deobf("software.bernie.geckolib:geckolib-forge-${minecraft_version}:3.0.106")
 
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
