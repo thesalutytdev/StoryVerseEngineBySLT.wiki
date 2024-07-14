@@ -18,9 +18,9 @@ paste this into build.gradle:
             includeGroup("software.bernie.geckolib")
         }
     }
-}
+}`
 
-dependencies {
+`dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 
     implementation fg.deobf("curse.maven:storyverse-1061764:5527322")
