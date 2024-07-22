@@ -1,6 +1,7 @@
 How can you interact with player from scripts? Explanation here!<br><br>
 
-`player` - scope for all actions with player<br>
+`player` - scope for all actions with player(`js
+player.functionName(arguments)`)<br>
 `sendMessage("Some cool message here")` - sendMessage sends a message(lol) to a player. Argument count: 1 | Argument type: String<br>
 `sendNamed("Character Name", "Message")` - sendNamed sends message like it was said from some character. Argument count: 2 | Argument type: String, String<br>
 `sendAsPlaer("Message")` - sendAsPlayer sends message like player himself said it. Argument count: 1 | Argument type: String<br>
