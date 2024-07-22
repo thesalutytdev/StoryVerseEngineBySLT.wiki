@@ -1,8 +1,8 @@
 How can you interact with player from scripts? Explanation here!
 
-`player` - scope for all actions with player
-`sendMessage("Some cool message here")` - sendMessage sends a message(lol) to a player. Argument count: 1 | Argument type: String
-`sendNamed("Character Name", "Message")` - sendNamed sends message like it was said from some character. Argument count: 2 | Argument type: String, String
+`player` - scope for all actions with player\n
+`sendMessage("Some cool message here")` - sendMessage sends a message(lol) to a player. Argument count: 1 | Argument type: String\n
+`sendNamed("Character Name", "Message")` - sendNamed sends message like it was said from some character. Argument count: 2 | Argument type: String, String\n
 `sendAsPlaer("Message")` - sendAsPlayer sends message like player himself said it. Argument count: 1 | Argument type: String
 `setNameVisible(true)` - setNameVisible changes player's name visibility to other players. Argument count: 1 | Argument type: Boolean
 `setCustomName("New name")` - !! NOT WORKING AT THE MOMENT !! setCustomName changes player's name. Argument count: 1 | Argument type: String
