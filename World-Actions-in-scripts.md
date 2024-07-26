@@ -15,3 +15,7 @@
 `use("overworld", 0.0, 1.0, 0.0)` - Uses block. Argument count: 4 | Argument type: String, Double, Double, Double<br>
 `useDoor("overworld", 0.0, 1.0, 0.0, true)` - Changes door state to 5-th argument. Argument count: 5 | Argument type: String, Double, Double, Double, Boolean<br>
 `armorSlot("HELMET")` - Returns ArmorSlot by String id. Argument count: 1 | Argument type: String<br>
+`key(72)` - Returns key based on first argument. Argument count: 1 | Argument type: Integer<br>
+`isDay()` - Returns true or false based on is day in player's world or not. Argument count: 0 | Argument type: void<br>
+`getCurrentTime()` - Returns current day time(Integer). Argument count: 0 | Argument type: void<br>
+`setBlock(0.0, 1.0, 0.0, block.block("minecraft", "diamond_block"))` - Sets block in position from x: 1, y: 2, z: 3 argument and block from 4-th. Argument count: 4 | Argument type: Double, Double, Double, String<br>
