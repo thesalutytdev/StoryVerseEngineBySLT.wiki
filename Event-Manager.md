@@ -8,11 +8,7 @@ Event types:<br>
  | item_dropped<br>
  | player_respawned<br>
  | key_pressed<br>
-<br>
-
 ***
-
-<br>
 `event` - scope name(`event.functionName(arguments)`)<br>
 `addEventListener("sleep", () => {player.sendMessage("Good night!")` - Adds event listener. Argument count: 2 | Argument type: String, Function.<br>
 `removeEventListener("sleep")` - Removes event listener. Argument count: 1 | Argument type: String.<br>
