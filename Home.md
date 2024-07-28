@@ -1,1 +1,1 @@
-Welcome to the StoryVerseEngineBySLT wiki!
+Welcome to the StoryVerse Engine wiki!
