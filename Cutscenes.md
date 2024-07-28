@@ -16,3 +16,21 @@ Syntax:<br>
 `build()` - Builds cutscene. Argument count: 0 | Argument type: void.<br>
 `start()` - Starts cutscene. Argument count: 0 | Argument type: void.<br>
 `finish()` - Finishes cutscene. Argument count: 0 | Argument type: void.<br>
+
+
+***
+
+**Moving Cutscenes**<br>
+<br>
+Syntax:<br>
+<br>
+`moving` - scope to create moving cutscene. (`moving.functionName(arguments)`)<br>
+<br>
+`newMoving("TheSALUTYT", time.sec(10))` - Creates moving cutscene, pinned to player. Argument count: 1 | Argument type: String, Object(instance of Time.ITime).<br>
+`startPosition(1.0, 0.0, 1.0)` - Sets cutscene's start position. Argument count: 3 | Argument type: Double.<br>
+`startRot(90, 3)` - Sets cutscene's start rotation. Argument count: 2 | Argument type: Double, Double.<br>
+`finishPos(1.0, 0.0, 1.0)` - Sets cutscene's finish position. Argument count: 3 | Argument type: Double.<br>
+`finishRot(90, 3)` - Sets cutscene's finish rotation. Argument count: 2 | Argument type: Double, Double.<br>
+`build()` - Builds cutscene. Argument count: 0 | Argument type: void.<br>
+`start()` - Starts cutscene. Argument count: 0 | Argument type: void.<br>
+`finish()` - Finishes cutscene. Argument count: 0 | Argument type: void.<br>
