@@ -16,4 +16,3 @@ Syntax:<br>
 `build()` - Builds cutscene. Argument count: 0 | Argument type: void.<br>
 `start()` - Starts cutscene. Argument count: 0 | Argument type: void.<br>
 `finish()` - Finishes cutscene. Argument count: 0 | Argument type: void.<br>
-***
