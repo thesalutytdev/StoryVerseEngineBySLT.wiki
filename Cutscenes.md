@@ -1,9 +1,9 @@
 **Static Cutscenes**<br>
 <br>
 Types:<br>
- FULL<br>
- ROT_ONLY<br>
- POS_ONLY<br>
+| FULL<br>
+| ROT_ONLY<br>
+| POS_ONLY<br>
 <br>
 Syntax:<br>
 <br>
