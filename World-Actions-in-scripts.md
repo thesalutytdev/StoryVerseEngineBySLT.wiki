@@ -19,3 +19,4 @@
 `isDay()` - Returns true or false based on is day in player's world or not. Argument count: 0 | Argument type: void<br>
 `getCurrentTime()` - Returns current day time(Integer). Argument count: 0 | Argument type: void<br>
 `setBlock(0.0, 1.0, 0.0, block.block("minecraft", "diamond_block"))` - Sets block in position from x: 1, y: 2, z: 3 argument and block from 4-th. Argument count: 4 | Argument type: Double, Double, Double, String<br>
+`breakBlock(0.0, 1.0, 0.0)` - Destroys block. Argument count: 3 | Argument type: Double, Double, Double.<br>
