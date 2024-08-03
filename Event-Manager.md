@@ -8,6 +8,9 @@ Event types:<br>
  | item_dropped<br>
  | player_respawned<br>
  | key_pressed<br>
+ | item_pickup<br>
+ | item_crafted<br>
+ | item_smelted<br>
 ***
 `event` - scope name(`event.functionName(arguments)`)<br>
 `addEventListener("sleep", () => {player.sendMessage("Good night!")` - Adds event listener. Argument count: 2 | Argument type: String, Function.<br>
@@ -26,4 +29,7 @@ Event types:<br>
 `getLastItemDropped()` - Returns last item dropped. Argument count: 0 | Argument type: void.<br>
 `getLastPlayerRespawned()` - Returns last player respawned. Argument count: 0 | Argument type: void.<br>
 `getLastKeyPressed()` - Returns last key pressed. Argument count: 0 | Argument type: void.<br>
+`getLastItemPickup()` - Returns last item pickup. Argument count: 0 | Argument type: void.<br>
+`getLastItemCrafted()` - Returns last item crafted. Argument count: 0 | Argument type: void.<br>
+`getLastItemSmelted()` - Returns last item smelted. Argument count: 0 | Argument type: void.<br>
 `clear()` - Clears event list. Argument count: 0 | Argument type: void.<br>
