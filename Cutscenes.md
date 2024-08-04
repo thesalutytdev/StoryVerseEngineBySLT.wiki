@@ -16,6 +16,14 @@ Syntax:<br>
 `build()` - Builds cutscene. Argument count: 0 | Argument type: void.<br>
 `start()` - Starts cutscene. Argument count: 0 | Argument type: void.<br>
 `finish()` - Finishes cutscene. Argument count: 0 | Argument type: void.<br>
+<br>
+Example:<br>
+`var cs = tickCutscene.newCutscene(player.getPlayerName(), time.milliSeconds(6000))
+.setType("FULL")
+.setPosition(-345.00, 70.00, 314.15)
+.setRotation(100, 9)
+.build()
+.start()`
 
 
 ***
