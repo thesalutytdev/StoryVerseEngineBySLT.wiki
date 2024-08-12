@@ -12,6 +12,7 @@
  * item_crafted<br>
  * item_smelted<br>
 ***
+# How To Use In Scripts<br>
 `event` - scope name(`event.functionName(arguments)`)<br>
 `addEventListener("sleep", () => {player.sendMessage("Good night!")` - Adds event listener. Argument count: 2 | Argument type: String, BaseFunction.<br>
 `removeEventListener("sleep")` - Removes event listener. Argument count: 1 | Argument type: String.<br>
