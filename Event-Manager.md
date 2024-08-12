@@ -1,16 +1,16 @@
 Event types:<br>
- | sleep<br>
- | message<br>
- | block_break<br>
- | block_interact<br>
- | dimension_change<br>
- | block_place<br>
- | item_dropped<br>
- | player_respawned<br>
- | key_pressed<br>
- | item_pickup<br>
- | item_crafted<br>
- | item_smelted<br>
+ * sleep<br>
+ * message<br>
+ * block_break<br>
+ * block_interact<br>
+ * dimension_change<br>
+ * block_place<br>
+ * item_dropped<br>
+ * player_respawned<br>
+ * key_pressed<br>
+ * item_pickup<br>
+ * item_crafted<br>
+ * item_smelted<br>
 ***
 `event` - scope name(`event.functionName(arguments)`)<br>
 `addEventListener("sleep", () => {player.sendMessage("Good night!")` - Adds event listener. Argument count: 2 | Argument type: String, Function.<br>
