@@ -1,4 +1,4 @@
-Event types:<br>
+# Event types:<br>
  * sleep<br>
  * message<br>
  * block_break<br>
