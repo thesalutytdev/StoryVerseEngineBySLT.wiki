@@ -13,7 +13,7 @@ Event types:<br>
  * item_smelted<br>
 ***
 `event` - scope name(`event.functionName(arguments)`)<br>
-`addEventListener("sleep", () => {player.sendMessage("Good night!")` - Adds event listener. Argument count: 2 | Argument type: String, Function.<br>
+`addEventListener("sleep", () => {player.sendMessage("Good night!")` - Adds event listener. Argument count: 2 | Argument type: String, BaseFunction.<br>
 `removeEventListener("sleep")` - Removes event listener. Argument count: 1 | Argument type: String.<br>
 `runEvent("sleep")` - Runs event. Argument count: 1 | Argument type: String.<br>
 `getLastMessage()` - Returns last chat message received. Shortcut: `getMsg()`. Argument count: 0 | Argument type: void.<br>
