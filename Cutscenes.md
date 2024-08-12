@@ -1,4 +1,4 @@
-**Static Cutscenes**<br>
+# Static Cutscenes<br>
 <br>
 Types:<br>
 | FULL<br>
@@ -28,7 +28,7 @@ Example:<br>
 
 ***
 
-**Moving Cutscenes**<br>
+# Moving Cutscenes<br>
 <br>
 Syntax:<br>
 <br>
