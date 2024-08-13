@@ -60,7 +60,9 @@ Argument count: 6 | Argument type: String, Integer, Boolean, String, String, Bas
 5. Slot - String<br>
 6. Is Fire Resistant - Boolean<br>
 7. Set No Repair - Boolean<br>
-Argument count: 7 | Argument type: String, Integer, String, String, String, Boolean, Boolean<br>
+Argument count: 7 | Argument type: String, Integer, String, String, String, Boolean, Boolean<br><br>
+
+`item.register("cool_item")` - Registers the item. Argument count: 1 | Argument type: String<br>
 
 ***
 # Armor materials<br>
