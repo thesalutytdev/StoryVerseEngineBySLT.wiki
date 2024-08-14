@@ -60,7 +60,6 @@ Syntax:<br><br>
 ***
 # Camera Entity<br>
 !! **WARNING** !!<br>
-This method works only on 5.7-Beta and higher and not optimized for multiplayer<br>
 <br>
 `camera.setCameraEntity('mobId')` - Sets player's camera entity to selected mob. Argument count: 1 | Argument type: String<br><br>
 
