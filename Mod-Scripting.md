@@ -74,4 +74,19 @@ Argument count: 7 | Argument type: String, Integer, String, String, String, Bool
 `material.setToughness(1.0) // Sets toughness`<br>
 `material.setKnockbackResistance(1.0) // Sets knockback resistance`<br>
 `material.setRepairIngredient(item.itemStack('minecraft:diamond', 1, '{}')) // Sets repair ingredient`<br>
-`material.build() // Builds material`<br>
+`material.build() // Builds material`<br><br>
+
+
+***
+# Commands<br>
+<br>
+!! **WARINING** !!<br>
+This feature is only accessible from 5.8-Beta or higher.<br>
+<br>
+`commands.createGeneralCommand('command-name', () => {/*actions on command execution*/})` - Crates command. Argument count: 2 | Argument type: String, BaseFunction<br><br>
+
+`commands.addNested('general-command-name', 'nest-name', () => {/*actions on command execution*/})` - Adds an command argument to general command. Argument count: 3 | Argument type: String, String, BaseFunction<br><br>
+
+`command.execute()` - Executes command. This function was made for using in Java code(like one bellow), but you can use them too. Argument count: 0 | Argument type: void<br><br>
+
+`command.executeNested()` - Executes nested command. Argument count: 0 | Argument type: void<br><br>
