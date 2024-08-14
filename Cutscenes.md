@@ -54,4 +54,14 @@ Syntax:<br><br>
 
 `start()` - Starts cutscene. Argument count: 0 | Argument type: void.<br>
 
-`finish()` - Finishes cutscene. Argument count: 0 | Argument type: void.<br>
+`finish()` - Finishes cutscene. Argument count: 0 | Argument type: void.<br><br>
+
+
+***
+# Camera Entity<br>
+!! **WARNING** !!<br>
+This method works only on 5.7-Beta and higher and not optimized for multiplayer<br>
+<br>
+`camera.setCameraEntity('mobId')` - Sets player's camera entity to selected mob. Argument count: 1 | Argument type: String<br><br>
+
+`camera.resetCamera()` - Resets camera. Argument count: 0 | Argument type: void.<br>
