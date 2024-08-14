@@ -53,5 +53,7 @@ How can you interact with player from scripts? Explanation here!<br><br>
 `setWaterWalk(true)` - Changes player ability to walk on water. Argument count: 1 | Argument type: Boolean<br>
 `getPlayerWorld()` - Returns player world. Argument count: 0 | Argument type: void<br>
 <br>
+`getPlayerHealth()` - Returns player health. Argument count: 0 | Argument type: void<br>
+<br>
 <br>
 // yessss, i finally did it!!!
