@@ -59,7 +59,6 @@ Syntax:<br><br>
 
 ***
 # Camera Entity<br>
-!! **WARNING** !!<br>
 <br>
 `camera.setCameraEntity('mobId')` - Sets player's camera entity to selected mob. Argument count: 1 | Argument type: String<br><br>
 
