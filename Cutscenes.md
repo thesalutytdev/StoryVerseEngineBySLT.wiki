@@ -1,6 +1,7 @@
 # Static Cutscenes<br>
 <br>
-Types:
+Types:<br>
+
 * FULL<br>
 * ROT_ONLY<br>
 * POS_ONLY<br>
