@@ -11,6 +11,7 @@
  * item_pickup<br>
  * item_crafted<br>
  * item_smelted<br>
+ * block_exploded<br>
 ***
 # How To Use In Scripts<br>
 `event` - scope name(`event.functionName(arguments)`)<br>
@@ -34,3 +35,4 @@
 `getLastItemCrafted()` - Returns last item crafted. Argument count: 0 | Argument type: void.<br>
 `getLastItemSmelted()` - Returns last item smelted. Argument count: 0 | Argument type: void.<br>
 `clear()` - Clears event list. Argument count: 0 | Argument type: void.<br>
+`getLastExplodedPos()` - Returns last explosion pos. Argument count: 0 | Argument type: void.<br>
