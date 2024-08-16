@@ -90,3 +90,17 @@ This feature is only accessible from 5.8-Beta or higher.<br><br>
 `command.execute()` - Executes command. This function was made for using in Java code(like one bellow), but you can use them too. Argument count: 0 | Argument type: void<br><br>
 
 `command.executeNested()` - Executes nested command. Argument count: 0 | Argument type: void<br><br>
+
+
+***
+# KeyBinds <br>
+
+(6.0-Beta+)<br>
+
+`bind.create('name', 75, 'keylist.storyverse', 'keyboard', () => {/*on press*/})` - Creates keybind. Argument explanation:<br>
+1. Name - String<br>
+2. Key Code - Integer<br>
+3. Key List - String<br>
+4. Type - String(Types: 'keyboard', 'mouse')<br>
+5. On Press - BaseFunction.<br>
+Argument count: 5 | Argument type: String, Integer, String, String, String, BaseFunction<br>
