@@ -81,8 +81,8 @@ Argument count: 7 | Argument type: String, Integer, String, String, String, Bool
 # Commands<br>
 <br>
 !! **WARINING** !!<br>
-This feature is only accessible from 5.8-Beta or higher.<br>
-<br>
+This feature is only accessible from 5.8-Beta or higher.<br><br>
+
 `commands.createGeneralCommand('command-name', () => {/*actions on command execution*/})` - Crates command. Argument count: 2 | Argument type: String, BaseFunction<br><br>
 
 `commands.addNested('general-command-name', 'nest-name', () => {/*actions on command execution*/})` - Adds an command argument to general command. Argument count: 3 | Argument type: String, String, BaseFunction<br><br>
