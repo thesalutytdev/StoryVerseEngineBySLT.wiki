@@ -61,6 +61,6 @@ Syntax:<br><br>
 ***
 # Camera Entity<br>
 
-`camera.setCameraEntity('mobId')` - Sets player's camera entity to selected mob. Argument count: 1 | Argument type: String<br><br>
+`camera.setCameraEntity('TheSALUTYT', 'mobId')` - Sets player's camera entity to selected mob. Argument count: 2 | Argument type: String,  String<br><br>
 
-`camera.resetCamera()` - Resets camera. Argument count: 0 | Argument type: void.<br>
+`camera.resetCamera('TheSALUTYT')` - Resets camera. Argument count: 1 | Argument type: String.<br>
