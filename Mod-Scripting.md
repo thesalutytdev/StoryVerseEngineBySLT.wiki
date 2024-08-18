@@ -91,6 +91,9 @@ This feature is only accessible from 5.8-Beta or higher.<br><br>
 
 `command.executeNested()` - Executes nested command. Argument count: 0 | Argument type: void<br><br>
 
+## Example: <br>
+
+`command.createGeneralCommand("nice", () => {sound.playSound('storyverse:fire-in-the-hole', 1, 1)})` <br><br>
 
 ***
 # KeyBinds <br>
@@ -103,4 +106,8 @@ This feature is only accessible from 5.8-Beta or higher.<br><br>
 3. Key List - String<br>
 4. Type - String(Types: 'keyboard', 'mouse' - Not Work!)<br>
 5. On Press - BaseFunction.<br>
-Argument count: 5 | Argument type: String, Integer, String, String, String, BaseFunction<br>
+Argument count: 5 | Argument type: String, Integer, String, String, String, BaseFunction<br><br>
+
+## Example:<br>
+
+`bind.create('eee', 44, 'keylist.storyverse', 'keyboard', () => {sound.playSound('storyverse:fire-in-the-hole', 1, 1)})`<br><br>
