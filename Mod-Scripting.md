@@ -101,6 +101,6 @@ This feature is only accessible from 5.8-Beta or higher.<br><br>
 1. Name - String<br>
 2. Key Code - Integer<br>
 3. Key List - String<br>
-4. Type - String(Types: 'keyboard', 'mouse')<br>
+4. Type - String(Types: 'keyboard', 'mouse' - Not Work!)<br>
 5. On Press - BaseFunction.<br>
 Argument count: 5 | Argument type: String, Integer, String, String, String, BaseFunction<br>
