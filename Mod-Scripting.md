@@ -25,7 +25,10 @@ Argument count: 8 | Argument type: String, String, String, Integer, Boolean, Str
 5. Tool Type - String<br>
 6. Hardness And Resistance - Double<br>
 7. Light Level - Integer<br>
-Argument count: 7 | Argument type: String, String, Integer, Boolean, String, Double, Integer<br>
+Argument count: 7 | Argument type: String, String, Integer, Boolean, String, Double, Integer<br><br>
+
+## Example: <br>
+
 
 ***
 # Items<br>
