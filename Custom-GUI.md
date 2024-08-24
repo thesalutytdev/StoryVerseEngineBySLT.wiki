@@ -1,3 +1,5 @@
+# Default GUI<br>
+
 `gui` - scope to all gui actions(`gui.functionName(arguments)`)<br><br>
 
 
