@@ -55,7 +55,12 @@ Argument count: 6 | Argument type: String, Double, Double, Double, Double, Boole
 
 # Overlays<br>
 
-`var overL = overlay.create('some_id', 1)` - Creates overlay gui builder.<br><br>
+`var overL = overlay.create('some_id', 1)` - Creates overlay gui builder. 2-nd argument is render mode.<br><br>
+
+## Render mode:<br>
+* 0 - Render everywhere
+* 1 - Render only in world
+* 2 - Render not in world<br><br>
 
 `overL.addLabel(overL.createLabel(100.0, 100.0, 100.0, 100.0, 'Hello World!', 10, true))` - Adds label.<br><br>
 
