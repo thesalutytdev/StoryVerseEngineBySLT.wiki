@@ -94,9 +94,11 @@ This feature is only accessible from 5.8-Beta or higher.<br><br>
 
 `command.executeNested()` - Executes nested command. Argument count: 0 | Argument type: void<br><br>
 
+`command.addPermissionLevel(4)` - Adds permission level to **current** command. Argument count: 1 | Argument type: Integer<br><br>
+
 ## Example: <br>
 
-`command.createGeneralCommand("nice", () => {sound.playSound('storyverse:fire-in-the-hole', 1, 1)})` <br><br>
+`command.createGeneralCommand("nice", () => {sound.playSound('storyverse:fire-in-the-hole', 1, 1)}).addPermissionLevel(4)` <br><br>
 
 ***
 # KeyBinds <br>
