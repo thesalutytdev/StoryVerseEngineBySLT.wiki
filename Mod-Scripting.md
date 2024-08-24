@@ -119,7 +119,7 @@ Argument count: 5 | Argument type: String, Integer, String, String, String, Base
 
 
 ***
-# Enchantments:<br>
+# Enchantments<br>
 
 (6.0-Beta+)<br>
 
