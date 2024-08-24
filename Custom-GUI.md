@@ -51,4 +51,55 @@ Argument count: 7 | Argument type: Double, Double, Double, Double, String, Doubl
 6 - Centred<br>
 Argument count: 6 | Argument type: String, Double, Double, Double, Double, Boolean<br>
 `renderBackground(true)` - Should we render GUI background. Argument count: 1 | Argument type: Boolean<br>
-`setCursorPos(100, 100)` - Sets cursor position on X - 1-st argument, Y - 2-nd argument. Argument count: 2 | Argument type: Integer, Integer<br>
+`setCursorPos(100, 100)` - Sets cursor position on X - 1-st argument, Y - 2-nd argument. Argument count: 2 | Argument type: Integer, Integer<br><br>
+
+# Overlays<br>
+
+`var overL = overlay.create('some_id', 1)` - Creates overlay gui builder.<br><br>
+
+`overL.addLabel(overL.createLabel(100.0, 100.0, 100.0, 100.0, 'Hello World!', 10, true))` - Adds label.<br><br>
+
+`overL.addItem(item.itemStack('minecraft:diamond', 12, '{}'), 100, 200)` - Adds item to screen.<br><br>
+
+`overL.addImage('path', 100, 100, 200, 200, true)` - Adds image. Argument explanation:<br>
+1. Path - String<br>
+2. X - Integer<br>
+3. Y - Integer<br>
+4. Width - Integer<br>
+5. Height - Integer<br>
+6. Centered - Boolean.<br><br>
+
+`overL.addMob('mobId', 100.0, 100.0, 90.0)` - Adds mob to screen. Argument explanation:<br>
+1. Mob Id - String<br>
+2. X - Double<br>
+3. Y - Double<br>
+4. Size - Double.<br><br>
+
+`overL.addCircleRect(10.0, 30.0, 100.0, 300.0, 4.0, 0x000000)` - Adds circle to screen. Argument explanation:<br>
+1. X - Double<br>
+2. Y - Double<br>
+3. X1 - Double<br>
+4. X2 - Double<br>
+5. Color - Integer.<br><br>
+
+`overL.onGuiTick(() => {/*actions on tick*/})` - Adds onTick actions.<br><br>
+
+`overL.setOnRender(() => {/*actions on render*/})` - Adds onRender actions.<br><br>
+
+`overL.render()` - Renders overlay.<br><br>
+
+`overL.enable()` - Enables overlay.<br><br>
+
+`overL.disable()` - Disables overlay.<br><br>
+
+`overL.remove()` - Removes overlay.<br><br>
+
+`overL.close()` - Closes overlay.<br><br>
+
+`overL.getWidth()` - Returns screen width.<br><br>
+
+`overL.getHeight()` - Returns screen height.<br><br>
+
+`overL.getMouseX()` - Returns mouse X.<br><br>
+
+`overL.getMouseY()` - Returns mouse Y.<br><br>
