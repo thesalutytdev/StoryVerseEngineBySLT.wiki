@@ -116,3 +116,66 @@ Argument count: 5 | Argument type: String, Integer, String, String, String, Base
 ## Example:<br>
 
 `bind.create('eee', 44, 'keylist.storyverse', 'keyboard', () => {sound.playSound('storyverse:fire-in-the-hole', 1, 1)})`<br><br>
+
+
+***
+# Enchantments:<br>
+
+(6.0-Beta+)<br>
+
+`var ench = enchant.create('cool_enchant')` - Creates enchantment builder instance and puts into variable to continue interaction with it<br><br>
+
+`ench.setMaxLevel(3)` - Sets previously created enchantment max level<br><br>
+
+`ench.setRarity('common')` - Sets enchantment rarity.<br><br>
+
+## Rarities:<br>
+* common
+* uncommon
+* rare
+* epic (or very-rare)<br><br>
+
+
+`ench.setType('trident')` - Sets enchantment type.<br><br>
+
+## Types:<br>
+* weapon
+* armor
+* armor-feet
+* armor-legs
+* armor-chest
+* armor-head
+* crossbow
+* bow
+* fishing-rod
+* trident
+* vanishing
+* breakable
+* digger
+* wearable<br><br>
+
+`ench.setSlots(["off-hand"])` - Sets enchantment slots.<br><br>
+
+## Slots:<br>
+* head
+* chest
+* legs
+* feet
+* off-hand (or offhand)<br><br>
+
+`ench.setOnAttack((attacker, target, level) => {})` - Not necessary. Sets on attack actions. BaseFunction Arguments explanation:<br>
+1. Attacker - MobController<br>
+2. Target - MobController<br>
+3. Enchantment Level - Integer<br><br>
+
+`ench.setOnHurt((target, attacker, level) => {})` - Not necessary. Sets on hurt actions. BaseFunction Arguments explanation:<br>
+1. Targer - MobController<br>
+2. Attacker - MobController<br>
+3. Damage - Integer<br><br>
+
+`ench.setOnTick((level) => {})` - Not necessary. Sets on attack actions. BaseFunction Argument explanation:<br>
+1. Enchantment Level - Integer<br><br>
+
+`ench.addIncompatible('minecraft', 'efficiency')` - Not necessary. Adds incompatible enchantment.<br><br>
+
+`ench.build()` - Builds and registers enchantment.
