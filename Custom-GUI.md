@@ -54,6 +54,7 @@ Argument count: 6 | Argument type: String, Double, Double, Double, Double, Boole
 `setCursorPos(100, 100)` - Sets cursor position on X - 1-st argument, Y - 2-nd argument. Argument count: 2 | Argument type: Integer, Integer<br><br>
 
 # Overlays<br>
+(6.0-Beta+ only)<br>
 
 `var overL = overlay.create('some_id', 1)` - Creates overlay gui builder. 2-nd argument is render mode.<br><br>
 
